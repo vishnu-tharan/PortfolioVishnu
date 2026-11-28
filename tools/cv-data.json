@@ -98,6 +98,8 @@
       "name": "Labriqo",
       "stack": "PHP, MySQL / MariaDB, HTML, CSS",
       "url": "https://github.com/vishnu-tharan/Labriqo",
+      "live_url": "https://labriqo.freepage.cc",
+      "live_label": "Live demo",
       "summary": "Built a university lab lending system with student requests and staff approvals, returns and overdue tracking. Used database transactions to keep stock and loan records consistent and tracked individual units with asset tags."
     },
     {
