@@ -47,7 +47,10 @@ def build_html(pdf_name):
         certificate = next(item for item in CERTIFICATES if item['id'] == certificate_id)
         events = events.replace('[Certificate]', '[' + link('./assets/certificates/' + certificate['file'], 'Certificate') + ']', 1)
     activities = '<p><strong>Competitive Hackathons &amp; Events:</strong> ' + events + '</p>'
-    activities += '<p><strong>Leadership &amp; Volunteering:</strong> ' + escape(DATA['leadership_volunteering']) + '</p>'
+    leadership = escape(DATA['leadership_volunteering'])
+    if DATA.get('leadership_letter'):
+        leadership += ' ' + link(DATA['leadership_letter'], 'AIESEC verification letter')
+    activities += '<p><strong>Leadership &amp; Volunteering:</strong> ' + leadership + '</p>'
     courses = ''
     for course in DATA['certifications']:
         courses += '<p><strong>' + escape(course['issuer']) + ':</strong> ' + escape(course['title'])
