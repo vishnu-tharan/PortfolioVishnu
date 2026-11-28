@@ -1,5 +1,5 @@
 VISHNUTHARAN BAVACHELVAN - PORTFOLIO DETAILS
-CV updated: 4 November 2026
+CV updated: 28 November 2026
 
 vtharan.b@gmail.com
 https://www.linkedin.com/in/vishnutharan
@@ -11,13 +11,12 @@ Faculty of Applied Science, University of Vavuniya
 Expected graduation: June 2027
 
 TECHNICAL SKILLS
-Languages: Java, JavaScript, C++, C, Python, SQL, HTML, CSS
-Frameworks: React, Next.js, React Native, Expo, Spring Boot, Node.js, Express
-Engineering: REST APIs, authentication, permissions, data consistency
-Databases: PostgreSQL, MongoDB, SQLite, Firebase
-Tools & testing: Git, Docker, Linux, GitHub Actions; Selenium automation, Postman
-Development environments: VS Code, IntelliJ IDEA
-Analysis & prototyping: MATLAB, Jupyter Notebook, Axure RP
+Languages: Java, JavaScript (ES6+), Python, C++, C, SQL, HTML5, CSS3, PHP, R
+Frameworks & Mobile: Spring Boot, React, Next.js, React Native, Expo, Node.js, Express, FastAPI, SQLAlchemy
+Databases & Storage: PostgreSQL, MongoDB, SQLite, Firebase Realtime Database, MySQL / MariaDB
+Web Development: RESTful APIs, Authentication, User roles, Docker, Git, GitHub Actions
+Testing & Tools: Postman, Selenium Automation, IntelliJ IDEA, VS Code
+Data Science: scikit-learn, pandas, NumPy, Matplotlib
 
 COMMON CV UPDATE
 Title: B.Sc. (Hons) in Information Technology Undergraduate

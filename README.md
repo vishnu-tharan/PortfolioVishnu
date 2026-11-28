@@ -73,17 +73,17 @@ The contact form submits through FormSubmit with its default spam verification a
 
 ## CV
 
-The portfolio has one [common CV](dist/cv.html) and [downloadable PDF](dist/assets/Vishnutharan-Bavachelvan-CV.pdf). The one-page CV includes the academic heading, technical skills, education, competitions, leadership, certificates and two academic references. Previous role-specific page URLs redirect to the common page, and their historical PDF URLs serve the same common document.
+The portfolio has one [common CV](dist/cv.html) and [downloadable PDF](dist/assets/Vishnutharan-Bavachelvan-CV.pdf). The one-page PDF includes a professional profile, education, technical skills, projects, coursework, competitions, leadership, certificates and two academic references. Previous role-specific page URLs redirect to the common page, and their historical PDF URLs serve the same common document.
 
-Edit `tools/cv-data.json`, then run `python tools/build_cv.py` with pypdf installed to regenerate the common PDF/web CV and compatibility copies for historical download URLs. The main PDF is also saved to `output/pdf/`. Run `python tools/check_cv.py` with pdfplumber to verify the monochrome layout, content, links, academic heading and consistency of all old URLs. Render and inspect both pages, then run `python tools/version_assets.py <new-release-name>`.
+Edit `tools/cv-data.json` for web CV content and update `tools/cv-source.pdf` to match. Run `python tools/build_cv.py` with pypdf installed to rebuild the web CV and copy the master PDF to the current and historical download URLs. The main PDF is also saved to `output/pdf/`. Run `python tools/check_cv.py` with pdfplumber to check the CV, inspect the web and PDF versions, then run `python tools/version_assets.py <new-release-name>`.
 
-The source has one `general` profile. `certificate_descriptions` supplies concise CV wording for participation and merit entries; the portfolio retains the fuller evidence descriptions. Confirmed dates remain supported without placeholders for unknown dates.
-
-CVs use a single column with black text, gray secondary text, thin rules below section headings, a concise profile and five skill groups. There is no rule above the name. The academic subtitle and contact links appear directly below it. Tools include Linux and GitHub Actions; Playwright and Vitest are omitted. The common profile enables `refined_layout`. Contact links have short labels, and education separates the institution from its dates. The web document stays white in both themes; surrounding controls use monochrome light/dark colors. All legacy PDF aliases are byte-identical to the common download. Selectable text and logical reading order support applicant-tracking compatibility; no automated screening score is claimed. The common CV has no targeted job title.
+The CV uses a centered academic heading, black text, thin rules below section headings and six skill groups. Testing & Tools lists Postman, Selenium Automation, IntelliJ IDEA and VS Code. Git, Docker and GitHub Actions appear under Web Development. The academic references sit side by side in the PDF and on wider screens. The web document stays white in both themes, and all legacy PDF downloads are byte-identical to the common PDF.
 
 ## Certificates and recognition
 
 Seven supplied certificates have descriptive filenames in `dist/assets/certificates/`, with organized copies in `output/certificates/`. Original files are preserved. The gallery uses existing portfolio colors in both themes, responsive cards, lazy previews and direct view/download links.
+
+The signed AIESEC membership and leadership verification letter is published under `dist/assets/letters/`. The portfolio Community section and both CV formats link to it.
 
 `tools/certificate-data.json` is the shared source for the gallery and the common CV. It separates SQL course completion, Cursor AI workshop participation, Trailblazers development-event participation, the school Accounting & ICT merit award, and participation in IEEEXtreme 17.0, IEEEXtreme 18.0 and HACKFORCE '23. No competition ranking or professional certification is inferred from participation.
 
