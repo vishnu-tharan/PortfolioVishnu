@@ -1,4 +1,4 @@
-import './journey.js?v=20261129-bugfixes';
+import './journey.js?v=20261129-secondcircuit';
 
 // Reveal content once when it enters the screen. Decorations stay still.
 document.documentElement.classList.add('motion-paused');
