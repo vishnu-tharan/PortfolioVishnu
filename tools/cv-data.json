@@ -96,6 +96,12 @@
       "summary": "Built a storefront with search, filters and cash-on-delivery checkout. Used MongoDB transactions to keep orders and stock in sync, and added admin tools for order tracking, packing slips and stock history."
     },
     {
+      "name": "SecondCircuit",
+      "stack": "Java, Spring Boot, Spring Security, React, MongoDB",
+      "url": "https://github.com/vishnu-tharan/SecondCircuit",
+      "summary": "Built an e-waste collection and recycling platform for Sri Lanka with center search, handover requests, staff weight and outcome logging, and admin approvals using session and CSRF authentication."
+    },
+    {
       "name": "Labriqo",
       "stack": "PHP, MySQL / MariaDB, HTML, CSS",
       "url": "https://github.com/vishnu-tharan/Labriqo",

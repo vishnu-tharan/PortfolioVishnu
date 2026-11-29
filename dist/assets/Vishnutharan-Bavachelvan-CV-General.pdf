@@ -1,724 +1,260 @@
-%PDF-1.3
-%âãÏÓ
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
 <<
-/PageMode /UseNone
-/Pages 2 0 R
-/Type /Catalog
+/F1 2 0 R /F2 3 0 R
 >>
 endobj
 2 0 obj
 <<
-/Count 1
-/Kids [ 3 0 R ]
-/Type /Pages
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
 >>
 endobj
 3 0 obj
 <<
-/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 30 0 R ]
-/Contents 25 0 R
-/MediaBox [ 0 0 595.2756 841.8898 ]
-/Parent 2 0 R
-/Resources <<
-/Font 26 0 R
-/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->>
-/Rotate 0
-/Trans <<
->>
-/Type /Page
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
 >>
 endobj
 4 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (mailto\072vtharan\056b\100gmail\056com)
->>
-/Border [ 0 0 0 ]
-/Rect [ 119.8518 755.0898 207.5118 765.8898 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (mailto:vtharan.b@gmail.com)
+>> /Border [ 0 0 0 ] /Rect [ 119.8518 759.0898 207.5118 769.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 5 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (tel\072\05394773646391)
->>
-/Border [ 0 0 0 ]
-/Rect [ 215.0178 755.0898 282.8238 765.8898 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (tel:+94773646391)
+>> /Border [ 0 0 0 ] /Rect [ 215.0178 759.0898 282.8238 769.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 6 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057vishnu\055tharan)
->>
-/Border [ 0 0 0 ]
-/Rect [ 365.3718 755.0898 393.3798 765.8898 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/vishnu-tharan)
+>> /Border [ 0 0 0 ] /Rect [ 365.3718 759.0898 393.3798 769.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 7 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057www\056linkedin\056com\057in\057vishnutharan)
->>
-/Border [ 0 0 0 ]
-/Rect [ 400.8858 755.0898 434.9058 765.8898 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://www.linkedin.com/in/vishnutharan)
+>> /Border [ 0 0 0 ] /Rect [ 400.8858 759.0898 434.9058 769.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 8 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057vishnu\055tharan\056github\056io\057PortfolioVishnu\057)
->>
-/Border [ 0 0 0 ]
-/Rect [ 442.4118 755.0898 475.4238 765.8898 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://vishnu-tharan.github.io/PortfolioVishnu/)
+>> /Border [ 0 0 0 ] /Rect [ 442.4118 759.0898 475.4238 769.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 9 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057vishnu\055tharan\057Buyoraa)
->>
-/Border [ 0 0 0 ]
-/Rect [ 46 489.8898 80.45 501.8898 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/vishnu-tharan/Buyoraa)
+>> /Border [ 0 0 0 ] /Rect [ 46 488.5898 80.45 500.5898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 10 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057buyoraa\056onrender\056com)
->>
-/Border [ 0 0 0 ]
-/Rect [ 306.29 489.8898 349.64 501.8898 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://buyoraa.onrender.com)
+>> /Border [ 0 0 0 ] /Rect [ 306.29 488.5898 349.64 500.5898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 11 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057vishnu\055tharan\057Labriqo)
->>
-/Border [ 0 0 0 ]
-/Rect [ 46 449.8898 82.67 461.8898 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/vishnu-tharan/SecondCircuit)
+>> /Border [ 0 0 0 ] /Rect [ 46 450.3898 113.79 462.3898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 12 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057vishnu\055tharan\057EventSphere)
->>
-/Border [ 0 0 0 ]
-/Rect [ 46 409.8898 107.13 421.8898 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/vishnu-tharan/Labriqo)
+>> /Border [ 0 0 0 ] /Rect [ 46 412.1898 82.67 424.1898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 13 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057eventsphere\055ica02\056onrender\056com)
->>
-/Border [ 0 0 0 ]
-/Rect [ 319.65 409.8898 365.78 421.8898 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://labriqo.freepage.cc)
+>> /Border [ 0 0 0 ] /Rect [ 264.58 412.1898 310.71 424.1898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 14 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057github\056com\057vishnu\055tharan\057Serviqo)
->>
-/Border [ 0 0 0 ]
-/Rect [ 46 369.8898 82.68 381.8898 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/vishnu-tharan/EventSphere)
+>> /Border [ 0 0 0 ] /Rect [ 46 373.9898 107.13 385.9898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 15 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057vishnu\055tharan\056github\056io\057PortfolioVishnu\057assets\057certificates\057vishnutharan\055ieeextreme\05518\055participation\0552024\056pdf)
->>
-/Border [ 0 0 0 ]
-/Rect [ 356.66 284.3898 401.67 296.3898 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://eventsphere-ica02.onrender.com)
+>> /Border [ 0 0 0 ] /Rect [ 319.65 373.9898 365.78 385.9898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 16 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057vishnu\055tharan\056github\056io\057PortfolioVishnu\057assets\057certificates\057vishnutharan\055ieeextreme\05517\055participation\0552023\056pdf)
->>
-/Border [ 0 0 0 ]
-/Rect [ 48.78 272.3898 93.79 284.3898 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://github.com/vishnu-tharan/Serviqo)
+>> /Border [ 0 0 0 ] /Rect [ 46 335.7898 82.68 347.7898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 17 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057vishnu\055tharan\056github\056io\057PortfolioVishnu\057assets\057certificates\057vishnutharan\055hackforce\055hackathon\055participation\0552023\056pdf)
->>
-/Border [ 0 0 0 ]
-/Rect [ 354.69 272.3898 399.7 284.3898 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://vishnu-tharan.github.io/PortfolioVishnu/assets/certificates/vishnutharan-ieeextreme-18-participation-2024.pdf)
+>> /Border [ 0 0 0 ] /Rect [ 356.66 250.6898 401.67 262.6898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 18 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057vishnu\055tharan\056github\056io\057PortfolioVishnu\057assets\057certificates\057vishnutharan\055trailblazers\055participation\0552024\056jpg)
->>
-/Border [ 0 0 0 ]
-/Rect [ 64.59 260.3898 109.6 272.3898 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://vishnu-tharan.github.io/PortfolioVishnu/assets/certificates/vishnutharan-ieeextreme-17-participation-2023.pdf)
+>> /Border [ 0 0 0 ] /Rect [ 48.78 238.8898 93.79 250.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 19 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057vishnu\055tharan\056github\056io\057PortfolioVishnu\057assets\057certificates\057vishnutharan\055cursor\055ai\055coding\055workshop\0552026\056png)
->>
-/Border [ 0 0 0 ]
-/Rect [ 77.13 162.8898 122.14 174.8898 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://vishnu-tharan.github.io/PortfolioVishnu/assets/certificates/vishnutharan-hackforce-hackathon-participation-2023.pdf)
+>> /Border [ 0 0 0 ] /Rect [ 354.69 238.8898 399.7 250.8898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 20 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057vishnu\055tharan\056github\056io\057PortfolioVishnu\057assets\057certificates\057vishnutharan\055introduction\055to\055sql\055sololearn\0552024\056jpg)
->>
-/Border [ 0 0 0 ]
-/Rect [ 381.7 148.8898 426.71 160.8898 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://vishnu-tharan.github.io/PortfolioVishnu/assets/certificates/vishnutharan-trailblazers-participation-2024.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 64.59 227.0898 109.6 239.0898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 21 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (tel\072\05394711071289)
->>
-/Border [ 0 0 0 ]
-/Rect [ 46 67.38976 121.34 79.3898 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://vishnu-tharan.github.io/PortfolioVishnu/assets/letters/Vishnutharan-Bavachelvan-AIESEC-Membership-and-Leadership-Letter-2026.pdf)
+>> /Border [ 0 0 0 ] /Rect [ 434.47 213.2898 460.04 225.2898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 22 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (mailto\072nagulanr\100vau\056ac\056lk)
->>
-/Border [ 0 0 0 ]
-/Rect [ 129.68 67.38976 218.2 79.3898 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://vishnu-tharan.github.io/PortfolioVishnu/assets/certificates/vishnutharan-cursor-ai-coding-workshop-2026.png)
+>> /Border [ 0 0 0 ] /Rect [ 77.13 128.1898 122.14 140.1898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 23 0 obj
 <<
 /A <<
-/S /URI
-/Type /Action
-/URI (mailto\072athiththanv\100vau\056ac\056lk)
->>
-/Border [ 0 0 0 ]
-/Rect [ 321 67.38976 419.53 79.38976 ]
-/Subtype /Link
-/Type /Annot
+/S /URI /Type /Action /URI (https://vishnu-tharan.github.io/PortfolioVishnu/assets/certificates/vishnutharan-introduction-to-sql-sololearn-2024.jpg)
+>> /Border [ 0 0 0 ] /Rect [ 381.7 114.3898 426.71 126.3898 ] /Subtype /Link /Type /Annot
 >>
 endobj
 24 0 obj
 <<
-/Type /Annot
-/Subtype /Link
-/Rect [ 264.58 449.8898 310.71 461.8898 ]
-/Border [ 0 0 0 ]
 /A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057labriqo\056freepage\056cc)
->>
-/P 3 0 R
+/S /URI /Type /Action /URI (tel:+94711071289)
+>> /Border [ 0 0 0 ] /Rect [ 46 31.28976 121.34 43.28976 ] /Subtype /Link /Type /Annot
 >>
 endobj
 25 0 obj
 <<
-/Length 8925
+/A <<
+/S /URI /Type /Action /URI (mailto:nagulanr@vau.ac.lk)
+>> /Border [ 0 0 0 ] /Rect [ 129.68 31.28976 218.2 43.28976 ] /Subtype /Link /Type /Annot
 >>
-stream
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-1 0 0 1 46 781.8898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 4 Tm /F2 24 Tf 28 TL 60.3218 0 Td (VISHNUTHARAN BAVACHELVAN) Tj T* -60.3218 0 Td ET
-Q
-Q
-q
-1 0 0 1 46 767.8898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL 129.6428 0 Td (B.Sc. \(Hons\) in Information Technology Undergraduate) Tj T* -129.6428 0 Td ET
-Q
-Q
-q
-1 0 0 1 46 753.8898 cm
-q
-0 0 0 RG
-n 73.8518 1.875 m 161.5118 1.875 l S
-n 169.0178 1.875 m 236.8238 1.875 l S
-n 319.3718 1.875 m 347.3798 1.875 l S
-n 354.8858 1.875 m 388.9058 1.875 l S
-n 396.4118 1.875 m 429.4238 1.875 l S
-BT 1 0 0 1 0 3 Tm 73.8518 0 Td 12 TL /F1 9 Tf 0 0 0 rg (vtharan.b@gmail.com) Tj ( \267 ) Tj (+94 77 364 6391) Tj ( \267 Jaffna, Sri Lanka \267 ) Tj (GitHub) Tj ( \267 ) Tj (LinkedIn) Tj ( \267 ) Tj (Portfolio) Tj T* -73.8518 0 Td ET
-Q
-Q
-q
-1 0 0 1 46 737.8898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F2 10.3 Tf 12 TL (PROFESSIONAL PROFILE) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 735.3898 cm
-q
-.5 w
-1 J
-.466667 .466667 .466667 RG
-n 0 0 m 503.2756 0 l S
-Q
-Q
-q
-1 0 0 1 46 696.3898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 26 Tm /F1 10 Tf 12 TL (Information Technology Honours undergraduate at the University of Vavuniya with hands-on experience building) Tj T* (web and desktop applications. Developed cash-on-delivery checkout and order tracking for Buyora, equipment) Tj T* (lending and returns for Labriqo, and service job tracking and invoice printing for Serviqo.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 680.3898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F2 10.3 Tf 12 TL (EDUCATION) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 677.8898 cm
-q
-.5 w
-1 J
-.466667 .466667 .466667 RG
-n 0 0 m 503.2756 0 l S
-Q
-Q
-q
-1 0 0 1 46 626.8898 cm
-q
-BT 1 0 0 1 0 38 Tm 12 TL /F2 10 Tf 0 0 0 rg (B.Sc. \(Hons\) in Information Technology) Tj /F1 10 Tf  T* (Faculty of Applied Science, University of Vavuniya) Tj  T* (2023 \226 Present \(Expected June 2027\)) Tj  T* (Selected for the Honours Degree Programme in 2026 based on academic performance.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 610.8898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F2 10.3 Tf 12 TL (TECHNICAL SKILLS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 608.3898 cm
-q
-.5 w
-1 J
-.466667 .466667 .466667 RG
-n 0 0 m 503.2756 0 l S
-Q
-Q
-q
-1 0 0 1 46 593.3898 cm
-q
-BT 1 0 0 1 0 2 Tm 12 TL /F2 10 Tf 0 0 0 rg (Languages:) Tj /F1 10 Tf ( Java, JavaScript \(ES6+\), Python, C++, C, SQL, HTML5, CSS3, PHP, R) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 579.3898 cm
-q
-BT 1 0 0 1 0 2 Tm 12 TL /F2 9.8 Tf 0 0 0 rg (Frameworks & Mobile:) Tj /F1 9.8 Tf ( Spring Boot, React, Next.js, React Native, Expo, Node.js, Express, FastAPI, SQLAlchemy) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 565.3898 cm
-q
-BT 1 0 0 1 0 2 Tm 12 TL /F2 10 Tf 0 0 0 rg (Databases & Storage:) Tj /F1 10 Tf ( PostgreSQL, MongoDB, SQLite, Firebase Realtime Database, MySQL / MariaDB) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 551.3898 cm
-q
-BT 1 0 0 1 0 2 Tm 12 TL /F2 10 Tf 0 0 0 rg (Web Development:) Tj /F1 10 Tf ( RESTful APIs, Authentication, User roles, Docker, Git, GitHub Actions) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 537.3898 cm
-q
-BT 1 0 0 1 0 2 Tm 12 TL /F2 10 Tf 0 0 0 rg (Testing & Tools:) Tj /F1 10 Tf ( Postman, Selenium Automation, IntelliJ IDEA, VS Code) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 523.3898 cm
-BT 1 0 0 1 0 2 Tm 12 TL /F2 10 Tf 0 0 0 rg (Data Science:) Tj /F1 10 Tf ( scikit-learn, pandas, NumPy, Matplotlib) Tj T* ET
-Q
-q
-1 0 0 1 0 -14 cm
-q
-1 0 0 1 46 521.3898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F2 10.3 Tf 12 TL (PROJECTS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 518.8898 cm
-q
-.5 w
-1 J
-.466667 .466667 .466667 RG
-n 0 0 m 503.2756 0 l S
-Q
-Q
-q
-1 0 0 1 46 503.8898 cm
-q
-0 0 0 RG
-n 0 .75 m 34.45 .75 l S
-n 260.29 .75 m 303.64 .75 l S
-BT 1 0 0 1 0 2 Tm 12 TL /F2 10 Tf 0 0 0 rg (Buyora) Tj /F1 10 Tf ( | JavaScript, React, Express, Node.js, MongoDB | ) Tj (Live store) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 477.8898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 14 Tm /F1 10 Tf 12 TL (Built a storefront with search, filters and cash-on-delivery checkout. Used MongoDB transactions to keep orders) Tj T* (and stock in sync, and added admin tools for order tracking, packing slips and stock history.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 463.8898 cm
-q
-0 0 0 RG
-n 0 .75 m 36.67 .75 l S
-n 218.5800 .75 m 264.7100 .75 l S
-BT 1 0 0 1 0 2 Tm 12 TL /F2 10 Tf 0 0 0 rg (Labriqo) Tj /F1 10 Tf ( | PHP, MySQL / MariaDB, HTML, CSS | Live demo) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 437.8898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 14 Tm /F1 10 Tf 12 TL -0.087151 Tw (Built a university lab lending system with student requests and staff approvals, returns and overdue tracking. Used) Tj T* 0 Tw (database transactions to keep stock and loan records consistent and tracked individual units with asset tags.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 423.8898 cm
-q
-0 0 0 RG
-n 0 .75 m 61.13 .75 l S
-n 273.65 .75 m 319.78 .75 l S
-BT 1 0 0 1 0 2 Tm 12 TL /F2 10 Tf 0 0 0 rg (EventSphere) Tj /F1 10 Tf ( | Python, FastAPI, SQLAlchemy, PostgreSQL | ) Tj (Live demo) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 397.8898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 14 Tm /F1 10 Tf 12 TL (Individual assignment for IT4123 \(P\), Agent Based Computing. Built five rule-based agents for venue scheduling,) Tj T* (ticket bookings, QR check-in, waitlists and notifications.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 383.8898 cm
-q
-0 0 0 RG
-n 0 .75 m 36.68 .75 l S
-BT 1 0 0 1 0 2 Tm 12 TL /F2 10 Tf 0 0 0 rg (Serviqo) Tj /F1 10 Tf ( | Java, Swing, SQLite, JDBC) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 357.8898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 14 Tm /F1 10 Tf 12 TL (Built a desktop workshop app to manage customers, vehicles and service jobs, record parts and labor charges,) Tj T* (search service history and print invoices for completed jobs.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 331.8898 cm
-q
-BT 1 0 0 1 0 14 Tm 12 TL /F2 10 Tf 0 0 0 rg (Selected coursework:) Tj /F1 10 Tf ( EL4122 Data Science \227 feature importance comparison in Python \267 IT4133 \(P\)) Tj T* (Bioinformatics \227 individual glioma data analysis in R \267 ) Tj /F2 10 Tf (Other project:) Tj /F1 10 Tf ( Pinglora \(Python ping monitor\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 315.8898 cm
-q
-BT 1 0 0 1 0 1.7 Tm 12 TL /F2 10.3 Tf 0 0 0 rg (COMPETITIONS & LEADERSHIP) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 313.3898 cm
-q
-.5 w
-1 J
-.466667 .466667 .466667 RG
-n 0 0 m 503.2756 0 l S
-Q
-Q
-q
-1 0 0 1 46 274.3898 cm
-q
-0 0 0 RG
-n 310.66 24.75 m 355.67 24.75 l S
-n 2.78 12.75 m 47.79 12.75 l S
-n 308.69 12.75 m 353.7 12.75 l S
-n 18.59 .75 m 63.6 .75 l S
-BT 1 0 0 1 0 26 Tm 12 TL /F2 10 Tf 0 0 0 rg (Competitive Hackathons & Events:) Tj /F1 10 Tf ( Competed in IEEEXtreme 18.0 [) Tj (Certificate) Tj (] and IEEEXtreme 17.0) Tj T* ([) Tj (Certificate) Tj (]; participated in Yarl Salesforce Ohana HACKFORCE ') Tj (23 [) Tj (Certificate) Tj (]; attended AIESEC Trailblazers) Tj T* (') Tj (24 [) Tj (Certificate) Tj (].) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 248.3898 cm
-q
-BT 1 0 0 1 0 14 Tm 12 TL /F2 10 Tf 0 0 0 rg (Leadership & Volunteering:) Tj /F1 10 Tf ( AIESEC in University of Vavuniya \(Oct 2025\226Feb 2026\). [) Tj (Letter) Tj (] Team Leader) Tj T* (for Marketing and Outgoing Global Volunteer. NORX delegates committee member. Member of the Month.) Tj T* (IEEE member since 2023. IEEEXtreme 18.0 organizing committee member and JamporIEEE logistics volunteer.) Tj T* ET
-0.5 w 388.470 12.7 m 414.040 12.7 l S
-Q
-Q
-1 0 0 1 0 -12 cm
-q
-1 0 0 1 46 232.3898 cm
-q
-BT 1 0 0 1 0 1.7 Tm 12 TL /F2 10.3 Tf 0 0 0 rg (CERTIFICATIONS & WORKSHOPS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 229.8898 cm
-q
-.5 w
-1 J
-.466667 .466667 .466667 RG
-n 0 0 m 503.2756 0 l S
-Q
-Q
-q
-1 0 0 1 46 214.8898 cm
-q
-BT 1 0 0 1 0 2 Tm 12 TL /F2 10 Tf 0 0 0 rg (Cisco Academy:) Tj /F1 10 Tf ( JavaScript Essentials 1 & 2 \(Foundations, Data Structures, OOP, DOM\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 188.8898 cm
-q
-0 0 0 RG
-n 31.13 .75 m 76.14 .75 l S
-BT 1 0 0 1 0 14 Tm 12 TL /F2 10 Tf 0 0 0 rg (Cursor AI / Techloom:) Tj /F1 10 Tf ( AI-Powered Coding Session Workshop \227 IEEE Student Branch, Univ. of Vavuniya \(Sep) Tj T* (2026\) [) Tj (Certificate) Tj (]) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 174.8898 cm
-q
-0 0 0 RG
-n 335.7 .75 m 380.71 .75 l S
-BT 1 0 0 1 0 2 Tm 12 TL /F2 10 Tf 0 0 0 rg (Sololearn:) Tj /F1 10 Tf ( Introduction to SQL \227 Relational Querying & Database Design [) Tj (Certificate) Tj (]) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 158.8898 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 1.7 Tm /F2 10.3 Tf 12 TL (ACADEMIC REFERENCES) Tj T* ET
-Q
-Q
-q
-1 0 0 1 46 156.3898 cm
-q
-.5 w
-1 J
-.466667 .466667 .466667 RG
-n 0 0 m 503.2756 0 l S
-Q
-Q
-q
-1 0 0 1 46 93.38976 cm
-q
-0 0 0 RG
-n 0 .75 m 75.34 .75 l S
-n 83.68 .75 m 172.2 .75 l S
-BT 1 0 0 1 0 50 Tm 12 TL /F2 10 Tf 0 0 0 rg (Dr. R. Nagulan) Tj /F1 10 Tf  T* (Senior Lecturer Gr. I, Faculty of Applied Science) Tj  T* (University of Vavuniya) Tj  T* (B.Sc. \(Jaffna\), M.Sc. in CS \(Peradeniya\), Ph.D. \(Kent, UK\)) Tj  T* (+94 71 107 1289) Tj ( \267 ) Tj (nagulanr@vau.ac.lk) Tj T* ET
-Q
-Q
-q
-1 0 0 1 321 93.38976 cm
-q
-0 0 0 RG
-n 0 .75 m 98.53 .75 l S
-BT 1 0 0 1 0 50 Tm 12 TL /F2 10 Tf 0 0 0 rg (Mr. Vasanthan Athiththan) Tj /F1 10 Tf  T* (Lecturer \(Probationary\), Faculty of Applied Science) Tj  T* (University of Vavuniya) Tj  T* (B.Sc. \(Hons\) in IT \(Jaffna, Sri Lanka\)) Tj  T* (athiththanv@vau.ac.lk) Tj T* ET
-Q
-Q
- 
-
-Q
-
-endstream
 endobj
 26 0 obj
 <<
-/F1 27 0 R
-/F2 28 0 R
+/A <<
+/S /URI /Type /Action /URI (mailto:athiththanv@vau.ac.lk)
+>> /Border [ 0 0 0 ] /Rect [ 321 31.28976 419.53 43.28976 ] /Subtype /Link /Type /Annot
 >>
 endobj
 27 0 obj
 <<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 
+  14 0 R 15 0 R 16 0 R 17 0 R 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 
+  24 0 R 25 0 R 26 0 R ] /Contents 31 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 30 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
 >>
 endobj
 28 0 obj
 <<
-/BaseFont /Helvetica-Bold
-/Encoding /WinAnsiEncoding
-/Name /F2
-/Subtype /Type1
-/Type /Font
+/PageMode /UseNone /Pages 30 0 R /Type /Catalog
 >>
 endobj
 29 0 obj
 <<
-/Author (Vishnutharan Bavachelvan)
-/CreationDate (D\07220261122122309\05305\04700\047)
-/Creator (\050unspecified\051)
-/Keywords ()
-/ModDate (D\07220261122122309\05305\04700\047)
-/Producer (ReportLab PDF Library \055 \050opensource\051)
-/Subject (\050unspecified\051)
-/Title (Curriculum Vitae \174 Vishnutharan Bavachelvan)
-/Trapped /False
+/Author (Vishnutharan Bavachelvan) /CreationDate (D:20261129232023+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261129232023+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Curriculum Vitae | Vishnutharan Bavachelvan) /Trapped /False
 >>
 endobj
 30 0 obj
 <<
-/Type /Annot
-/Subtype /Link
-/Rect [ 434.47 246.3898 460.04 256.3898 ]
-/Border [ 0 0 0 ]
-/A <<
-/S /URI
-/Type /Action
-/URI (https\072\057\057vishnu\055tharan\056github\056io\057PortfolioVishnu\057assets\057letters\057Vishnutharan\055Bavachelvan\055AIESEC\055Membership\055and\055Leadership\055Letter\0552026\056pdf)
->>
-/P 3 0 R
+/Count 1 /Kids [ 27 0 R ] /Type /Pages
 >>
 endobj
+31 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3925
+>>
+stream
+Gau0F=a/Rj(4OT5W2CMG)QV6q1G=_BN_/^Q7&PCWA0/mf$l'-bXT^Y3k/Yel98eK)3H:s\F"j7beQoodh*m^4MuTZ'%9JLZc.J'n-8R53]4\!N3,CK]UY2-ohO*Csa('SE2=+YaLHBIKX"P`V2n7J@\$HL0buWK@@[9BN=WVuI@:%Qi/[L3YZT1,C1_).AJ"BpUVLrZ-2Y]*G?B-A)#1meHljK<]K:VE]LEI]/IodKEHr1`m&-[B&[9b`t@Tn2tF0%us1F!/7pA*cI`TcQp9ZClghlC;,1T=hA'B(]IO]lSScgb6cMhKDtSr$Xrh;&PJlLsoSS\BFa1Z(*:/l[KF^<9R$oM!.[lRsFt@$0^HNNVM1Xg2chkZRWI.bj=M;e%K8naWd^CmF<']q3t\ea"+OY5<$8h_Q7YZ'PP-S_Xqi\\(g1)o=E>YESMRAGaM8lsu;3H,=(Om\e$]bK't>8mCn?IC;81(%6Y947Fr14bn<+heXoicgU=4hI/\ofn@BV]QrBrR9es!qtj)ur#k.^GlPpg9!WdY8QEBE8!/EFFh1ol#?DQE-<=pW=bTRFDPoE0UECE2>Rr0?5)^kalL]_lffo=7SVKo\EV98L_t!6BB@$TmE7)o\k&tUZnm)bJaDH8cHi78\k9HG*`!/;CA/[V5aH9"Z.&f=#=l,)S`\Wo4"i<fJ7$>]/bLA]P`&Drm\"#V(Crqu*Su8L=9`2U?M%jqXfNg,)\Vq>iJPI9**Q'or([4;aer6faOUSW/WPQm!7RUuCjt,TX&pp1p778M@=h#1)K?>uu[n7b^b7Yj[?ulN8fNGpg$%O=NbN4$riiG=!&i#69DbNQb-ZQ0TR..^Urh_aQ67S.XKYUsEh:')[6,jj4(Y4G%Zg+cF<r]%U2SXUPm`XI$_:e&MkM]eQR'e!p2sKS=K$1KZrX7_$,ZWjm@-_TR\Q(T?1sE.g?k;'04NsQ%V?=[P0GT6ZPas$IDO&3/^IT9`A[/h4%G%gIG+4:%fS!g*#a-lo<:BE\0Wab.^MT7OndY?D&d0C.:*]C/+BMEh/f'9TO@pbH="?S>JhS7Xj!g;3=ZkbdZ'$7t:hplaK^HSDp0X&k%J[9WnFClf"M4j[`fj!@I[4nort>7ArN>,04$OBbS(Y.Uj$(<Z.8;"o/TSQ:ks)TJ:EDM^#2Fa+kVWVZ\^jjg]H9>PmBG>^[T%7%%=e-R01_6J-QR@j]:-8)(^)`t>i'YV[*9etmi0P\\aAQXpZZNnljI2d4K@HcAUe2kl:sh.8V(pT#n)Os([Ohp%)N8kim5%-4YsgJj_&ar5i3^4J8u4f[@.JO&K_SbG]U^MCiDJe.LmYAql5ng>gG.+=$,H4B:RmR8d-*<`'Wh&j]82q6:%+=9#V0\I\rs*):Z0XM4bk[]-rjKPA3lEhI75sO^7KFo(01g28En]=0(j!;J2C?.DP8N0HC>'q`J=A/5/1I&a)\f7</Rr+iU]S70;)d<VR]"%R\(/?VkmM6)]udX8G&UbdY_Z'<+a"Iq(:2U'$ND/c`T#lsQkrjt"kGX\/E0E@.DN^1ZKtd@eB@"`+HH[>J`[Ij0Qf_c=k3QSf66K?R(8_%Xnu7]!n/fB[g,]*0I)[Z4<&ah(UD\m@b:<u%Iu8&JI[5It-uO[Hl25<?J&NDZ#[rM#-'**9m.3YMlqU"->!@Wuo!e^[#JS,2S^h\=&dSl>X?T[fL!C<ie]W!mSqYM+no?n$o*'ho/tkf"1MY5Hhk^g9kMTb9ib>+BZ+-kl]nC/0>QE7n[o\;ZkEf:5?h?\>(t?7UOm2,8E/[k(JE6&9Y\)qSMGU5Rb7nP5K8h8Wl#n+-9Zd-D%rAe^9:1>&_0$.hThS47O)LfS?"Pbc=-[1%$0mU#^t!t`d;r;N`?&;X0%o:\jp>\6Kfd+M,njTjS/-`HuYKTtV8<Q=T9Y!nC4s0QQ`?.25B21)EeJ3N5i&SY(G:dn?S;.X#).,d(C8CDY!1FfqmStk_@2/Ya"4+(&ELRKm(+biJh"JQ(DdgWoJHPCM*XIGodQ9_oUH%t0]0N@!=mHXfgKEq-[M:uoV,#>W@&O)J!_dIf,peGR<7fdGq]T(R?$':h;U^=A_lES!8+m+1DeJK_s]E@BEFk!bA?'JO(db:N%PeX4m8%[s!ga]^`UZ\,Lf`VPkn%(rEp`6D]fQ7M:X@hWrni?@UQ,h)C,cB68m*m&Zp,TROkFrIUJkgKo0eWp(_rO^K5OB17+;doYAY_S1S:VAE)S2g?(XtOmj[RO:*g&XJ:s7,4<+IQ?MmO3Z[Vm+6.t=3T[%#.Q%A$e?b3\0V=!M@bJM+cb.E\1M$pA0mI\;Sc1^_?C7$5sUe+XgPbP9310X+g#<$Q/;(sa1cqTk@0l7iJNqYj04G=/cAkEuN@J\-7A1s$t^>-rdL()NqN"p&aB-ooV1S2teI!=q<.Tm'*@V?"/fdir4k9%`?i9,']-4CaYuqg.,JC(B"SlQZ(Zj7Nm7-TK-[a.k!#WW@?oIPu#-Q:@a$^,W'g@_)_I(?7-,4]KC>"UfCih[6a;JNK/Q6nSFdGblXVJeGUU.?+f=JHNe9:XG1eq5m1.p!%&Cf6?Fe=#Kh(r/YBnNWb=Qk`f-"=Zrs>jQAGjZtmnGKm,\\#\cW!gX5urHSbc%/_2K$Bu8l9Hbi!mK#uPH,oI.B[-41X'IaIDXU*cmLeOLNQ_@:2j\..,%BI@QfX8P+Mb'Qi@DnA6'p#e252(57QqKZCF`N+6RD>K\$^<^!o)NA7C0?^n&8Y''^J`u_Q*cU*/?a9Ac;,&15+/tF+.`m(]XbToc,MSM%+(867YC<[1q4O_[NFcl>4M(7;8CJ:SJr/Z6Z`jjdE:[gG?l[9MN9(V'A#TS><hZ)F_1*BHmmG1).('a@(XK23t&"L5Ul!`ZpG>#\,3O1cI1I_99^n]8^e2nM(H`iV_iYF)<F-4>MPm8,o_n7UL1>qTIb^`?1sm7I1/PBZ=]5X:B%;H[(4mL\i"qthXrPH#r7`\?68l[Sj5pY*Wb+0.5rY"3P-7>5?uu;LElNei_F$FQ;)XZ`)#4-?p"cc6T.TIN:%nh8$`Z(G&iW3eB03g^A"Mh"ZXka3dqMJa)m9Cdf@EIHZ1/g2,HrVL=\Vg-qBg[W,^Ja?)]LdH/uNWkEDAhUNrk4e)(OQVe<'&h\qap-3D1[.^.,#?a8U<inW74-r?%7X!\N=H+$QAiE`8I5Y/;A#.qU;re_s6M$;*qA_CfEEI_FIZ+?\6=8FSl84-cA52"B25cW-[<\bBgTcQk]`Z?[2ZJ`"cK1's5Jemi=-gmhCW4P;u+WB1d;RX0i2igb%^4t'*e(OM*>Wath;Z#QfqB<A]\S[n#csteEjsc/oWp(TsL#iT?ND*k$.Q5WUq!I$3E]HK.V=[kU;U8rACCA4q:jG/V$E['k-aP'/.66CGRi=1Lk;QK0)90%D%!h36p==o]UG[3)1Zm;bq]V+blANIqSJXL,MNh9b$FS>eon[XYWn)IC`YVqF03,-M'=C;8:j,<@BORi"VW]k."_Jn.2<Kgi4O-X&-3E-GXAc*Koh,tO]rpd5&)-5Y*!@`hHIB<AQZ8NAC7Z6j"&t0-G%a6:7AQIbK(t^kA6V`6X0FND(Xs\B:?B2[)Z/B,#FC&d$B;+VOA/4]UZpug3,4Gu^-b9ZlF?:#SNsH$=HQ(4DXICiL0bC4,t0MtLA_ep1$dN(9@;?bT<*&E"A\tC%%Ms`VdOb`a<M`j_gt9s+C[p'[=sY2KY>8D@qno&4UBT-kZ_74L__:Vq)GkYo`hgd=8EkH^0s:'X%:$'FH:m0[5?0Co`rDXK'u(K0mY5Gdh!.]$F!idrtc\qTj[H?L?AaONTf=L2W3:):\7N5frqgW'l<W$V]>Mpa)$hhA[\DDL[8=d*-Ol7O`f/">I)3A[!gt3qQ+j/j+fHc/+Zs&9oC#VlMp4qrrFVNr.+~>endstream
+endobj
 xref
-0 31
+0 32
 0000000000 65535 f 
-0000000015 00000 n 
-0000000083 00000 n 
-0000000142 00000 n 
-0000000503 00000 n 
-0000000693 00000 n 
-0000000867 00000 n 
-0000001069 00000 n 
-0000001282 00000 n 
-0000001506 00000 n 
-0000001710 00000 n 
-0000001902 00000 n 
-0000002107 00000 n 
-0000002317 00000 n 
-0000002522 00000 n 
-0000002727 00000 n 
-0000003038 00000 n 
-0000003347 00000 n 
-0000003663 00000 n 
-0000003968 00000 n 
-0000004279 00000 n 
-0000004594 00000 n 
-0000004760 00000 n 
-0000004944 00000 n 
-0000005130 00000 n 
-0000005330 00000 n 
-0000014308 00000 n 
-0000014352 00000 n 
-0000014460 00000 n 
-0000014573 00000 n 
-0000014934 00000 n 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000499 00000 n 
+0000000667 00000 n 
+0000000851 00000 n 
+0000001043 00000 n 
+0000001243 00000 n 
+0000001426 00000 n 
+0000001603 00000 n 
+0000001794 00000 n 
+0000001978 00000 n 
+0000002154 00000 n 
+0000002343 00000 n 
+0000002530 00000 n 
+0000002714 00000 n 
+0000002980 00000 n 
+0000003244 00000 n 
+0000003515 00000 n 
+0000003778 00000 n 
+0000004063 00000 n 
+0000004326 00000 n 
+0000004593 00000 n 
+0000004754 00000 n 
+0000004927 00000 n 
+0000005101 00000 n 
+0000005480 00000 n 
+0000005550 00000 n 
+0000005872 00000 n 
+0000005933 00000 n 
 trailer
 <<
-/Size 31
-/Root 1 0 R
+/ID 
+[<5b24a4a763c721ee72d7ddb8b11265b9><5b24a4a763c721ee72d7ddb8b11265b9>]
+% ReportLab generated PDF document -- digest (opensource)
+
 /Info 29 0 R
-/ID [ <37d0b7cddf52a22cd9cdff7fcadbf712> <37d0b7cddf52a22cd9cdff7fcadbf712> ]
+/Root 28 0 R
+/Size 32
 >>
 startxref
-15282
+9950
 %%EOF
