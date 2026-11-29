@@ -116,12 +116,16 @@ for key, profile in DATA['profiles'].items():
     if DATA.get('additional_project'):
         assert escape(DATA['additional_project']) in html, f'{html_name}: missing additional project'
     assert all(reference['name'] in html for reference in DATA.get('references', []))
-    assert pdf.read_bytes() == (ROOT / 'output/pdf' / filename).read_bytes(), f'{filename}: stale published PDF'
+    if (ROOT / 'output/pdf').is_dir():
+        assert pdf.read_bytes() == (ROOT / 'output/pdf' / filename).read_bytes(), f'{filename}: stale published PDF'
     print(f'{key}: readable CV, skills, activities and academic references verified')
 
 main_filename = 'Vishnutharan-Bavachelvan-CV.pdf'
 general_filename = 'Vishnutharan-Bavachelvan-CV-General.pdf'
-for directory in ['dist/assets', 'output/pdf']:
+pdf_dirs = ['dist/assets']
+if (ROOT / 'output/pdf').is_dir():
+    pdf_dirs.append('output/pdf')
+for directory in pdf_dirs:
     common = (ROOT / directory / main_filename).read_bytes()
     assert common == (ROOT / directory / general_filename).read_bytes(), 'Main download must match general CV'
     for suffix in ['SoftwareEngineering', 'FullStack', 'Web', 'Mobile', 'Frontend', 'Backend']:

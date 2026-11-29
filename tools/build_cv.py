@@ -18,7 +18,10 @@ SOURCE = ROOT / 'tools/cv-source.pdf'
 
 
 def link(url, label):
-    return f'<a href="{escape(url, quote=True)}">{escape(label)}</a>'
+    extra = ''
+    if url.startswith(('http://', 'https://', './assets/')):
+        extra = ' target="_blank" rel="noopener noreferrer"'
+    return f'<a href="{escape(url, quote=True)}"{extra}>{escape(label)}</a>'
 
 
 def section(title, content):
@@ -82,7 +85,7 @@ def build_html(pdf_name):
     body += section('Certifications & Workshops', courses)
     references = ''.join(reference_html(reference) for reference in DATA['references'])
     body += section('Academic References', f'<div class="cv-references">{references}</div>')
-    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Curriculum Vitae | {escape(DATA['name'])}</title><script src="./src/theme-init.js"></script><link rel="stylesheet" href="./theme.css"><link rel="stylesheet" href="./cv.css?v=cv-references"><link rel="stylesheet" href="./cv-theme.css"></head>
+    return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Curriculum Vitae | {escape(DATA['name'])}</title><script src="./src/theme-init.js"></script><link rel="stylesheet" href="./theme.css"><link rel="stylesheet" href="./cv.css"><link rel="stylesheet" href="./cv-theme.css"></head>
 <body class="cv-page"><nav class="cv-toolbar" aria-label="CV navigation"><a href="./index.html">← Back to portfolio</a><div class="cv-toolbar-actions"><button class="cv-theme-toggle" type="button" data-theme-toggle aria-label="Switch theme">◐</button><a class="cv-button" href="./assets/{pdf_name}" download>Download CV <span>PDF ↓</span></a></div></nav><main class="cv-sheet cv-sheet-refined"><header class="cv-heading cv-heading-centered"><h1>{escape(DATA['name'].upper())}</h1><p class="cv-role">{escape(DATA['role'])}</p><div class="cv-contact">{' · '.join(contacts)}</div></header>{body}</main><script type="module" src="./src/preferences.js"></script></body></html>'''
 
 
@@ -101,6 +104,8 @@ def main():
             shutil.copyfile(SOURCE, directory / (BASE + suffix + '.pdf'))
     for name, suffix in [('cv.html', ''), ('cv-general.html', '-General')]:
         (ROOT / 'dist' / name).write_text(build_html(BASE + suffix + '.pdf'), encoding='utf-8', newline='\n')
+    from secure_pages import secure_pages
+    secure_pages(ROOT / 'dist')
     print('Published the master PDF unchanged and rebuilt matching web CVs.')
 
 
