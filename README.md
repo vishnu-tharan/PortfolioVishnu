@@ -1,24 +1,61 @@
 # VISHNU — Personal Portfolio
 
-My personal portfolio showcasing technical skills, education, and community involvement.
+**Live site:** [vishnu-tharan.github.io/PortfolioVishnu](https://vishnu-tharan.github.io/PortfolioVishnu/) · **Web CV:** [View CV](https://vishnu-tharan.github.io/PortfolioVishnu/cv.html) · **PDF CV:** [Download PDF](dist/assets/Vishnutharan-Bavachelvan-CV.pdf)
 
-I'm Vishnutharan Bavachelvan, a full-stack developer and B.Sc. (Hons) Information Technology undergraduate at the University of Vavuniya, available for remote work worldwide and on-site work in Sri Lanka.
+![Vishnutharan Bavachelvan — Full-Stack Developer Portfolio](dist/assets/social-preview.png)
 
-## About the portfolio
+Personal portfolio of **Vishnutharan Bavachelvan**, B.Sc. (Hons) in Information Technology undergraduate at the University of Vavuniya. Open to software development internships remotely worldwide and on-site in Sri Lanka.
 
-The portfolio keeps its black-and-red design with an interactive education timeline.
+## Featured Projects
 
-- Dark and light modes with a saved preference
-- Responsive layouts for desktop and mobile
-- Keyboard-accessible navigation
-- Static background accents without continuous decorative animation
-- Education, certificates, memberships, a common CV and contact details
+| Project | Stack | Links |
+| --- | --- | --- |
+| **Buyora** | JavaScript, React, Express, Node.js, MongoDB | [Live store](https://buyoraa.onrender.com) · [GitHub](https://github.com/vishnu-tharan/Buyoraa) |
+| **SecondCircuit** | Java, Spring Boot, Spring Security, React, MongoDB | [GitHub](https://github.com/vishnu-tharan/SecondCircuit) |
+| **Labriqo** | PHP, MySQL / MariaDB, HTML, CSS | [Live demo](https://labriqo.freepage.cc) · [GitHub](https://github.com/vishnu-tharan/Labriqo) |
+| **EventSphere** | Python, FastAPI, SQLAlchemy, PostgreSQL | [Live demo](https://eventsphere-ica02.onrender.com) · [GitHub](https://github.com/vishnu-tharan/EventSphere) |
+| **Serviqo** | Java, Swing, SQLite, JDBC | [GitHub](https://github.com/vishnu-tharan/Serviqo) |
 
-## Technologies
+- **Other project:** [Pinglora](https://github.com/vishnu-tharan/Pinglora) (Python, Tkinter, SQLite)
+- **Coursework:** [Adult Income and Feature Importance](https://github.com/vishnu-tharan/Data_Science_2021ICT106) (`EL4122 Data Science`, Python) · [Glioma Grade Classification](https://github.com/vishnu-tharan/2021ICT106) (`IT4133 (P) Bioinformatics`, R)
 
-HTML, CSS and JavaScript. A small Python server is included for local development. The portfolio runs without a framework or build step.
+## Highlights
 
-## Run locally
+- **Zero-framework static site:** Built with semantic HTML, modular CSS, and ES modules in vanilla JavaScript — no frontend bundler or runtime dependencies.
+- **Project screenshot galleries:** Dedicated gallery pages for Buyora (13), SecondCircuit (26), Labriqo (15), EventSphere (15), Serviqo (9), and Pinglora (6) with lazy loading and full-size views.
+- **Accessible & responsive:** Dark and light themes with saved preference, keyboard-navigable education timeline, skip links, and mobile-first touch targets.
+- **Synced web & PDF CV:** Single-page ATS-friendly [PDF CV](dist/assets/Vishnutharan-Bavachelvan-CV.pdf) and matching printable [web CV](dist/cv.html) generated from `tools/cv-data.json`, with legacy URL compatibility.
+- **Verified evidence:** Certificate gallery (7 documents) and signed AIESEC membership & leadership verification letter under `dist/assets/`.
+- **Security & CI:** Per-page Content Security Policy with inline JSON-LD SHA-256 hash verification, FormSubmit contact form with honeypot, and automated checks before GitHub Pages deployment (see [SECURITY-AUDIT.md](SECURITY-AUDIT.md)).
+
+## Project Structure
+
+```text
+dist/
+  index.html                     Main portfolio page
+  cv.html, cv-general.html       Printable web CV (plus legacy redirects)
+  *-screenshots.html             Project screenshot gallery pages
+  contact-sent.html              Contact form confirmation page
+  *.css                          Modular theme, layout, CV, and gallery styles
+  src/                           Vanilla JS modules (timeline, theme, scroll, contact)
+  assets/                        Profile image, social card, CV PDFs, screenshots, certificates & letters
+tools/
+  serve.py                       Local static preview server
+  cv-data.json, cv-source.pdf    Shared CV metadata and master PDF
+  certificate-data.json          Shared certificate gallery metadata
+  build_cv.py                    Publish master PDF and rebuild web CV pages
+  build_certificates.py          Rebuild certificate gallery cards with real image dimensions
+  build_skills.py                Rebuild technical skills badge grid
+  version_assets.py              Sync ?v= cache-busting parameters and reapply CSP
+  secure_pages.py                Generate per-page CSP and referrer meta tags
+  portfolio.test.mjs             Automated link, module, and CSP hash tests
+  check_cv.py                    Validate PDF/web CV parity, links, and formatting
+  check_certificates.py          Validate certificate metadata and gallery links
+```
+
+See [CODE-GUIDE.md](CODE-GUIDE.md) for coding conventions and editing tips.
+
+## Run Locally
 
 ```sh
 git clone https://github.com/vishnu-tharan/PortfolioVishnu.git
@@ -26,77 +63,32 @@ cd PortfolioVishnu
 python tools/serve.py 5173
 ```
 
-Open [localhost:5173](http://localhost:5173) in your browser.
+Open [http://localhost:5173](http://localhost:5173) in your browser.
 
-## Project structure
+## Maintenance & Verification
 
-```text
-dist/
-  index.html       Page content and sections
-  style.css        Styling and responsive layouts
-  src/
-    main.js        Page reveals
-    journey.js     Education timeline
-tools/
-  serve.py         Local development server
+After updating content or assets:
+
+```sh
+# Rebuild generated sections as needed
+python tools/build_skills.py
+python tools/build_certificates.py
+python tools/build_cv.py --pdf path/to/updated-cv.pdf
+
+# Sync asset versions and reapply CSP headers (required before publishing)
+python tools/version_assets.py <release-name>
+
+# Run automated verification checks
+node --test tools/portfolio.test.mjs
+python tools/check_certificates.py
+python tools/check_cv.py
 ```
 
-To deploy, serve the contents of `dist/` with any static website host.
-
-## Appearance and interactions
-
-The header provides a dark/light toggle and saves the selected theme locally when storage is available. Both themes use static gradient accents. The education timeline is interactive. The portfolio does not load a terminal, search dialog, sound engine or GitHub activity feed.
-
-The profile card uses the supplied photo in `dist/assets/vishnu-profile.jpeg`, preserving its natural proportions. Mobile layouts include larger touch targets, safe-area spacing. Light-theme refinements are in `dist/light-mode.css`.
-
-After changing assets, run `python tools/version_assets.py <new-release-name>` before publishing. This updates HTML asset URLs and module imports together.
-
-## Verification
-
-Run `node --test tools/portfolio.test.mjs` to check local links, browser module dependencies and security policies. The website itself has no Node dependency or build step. Preview with the local Python server before publishing.
-
-Browser checks cover dark/light themes, saved appearance, responsive layouts, and education navigation. Mobile checks use browser viewport emulation.
-
-The GitHub Pages workflow publishes `dist/` when commits reach `main`. The local publishing checkout under `.sites-runtime/github-publish/` contains the matching GitHub history; the main workspace keeps the editable site files.
+Pushes to `main` automatically run `node --test tools/portfolio.test.mjs` and deploy `dist/` via GitHub Pages.
 
 ## Contact
 
-- Email: [vtharan.b@gmail.com](mailto:vtharan.b@gmail.com)
-- GitHub: [vishnu-tharan](https://github.com/vishnu-tharan)
-- LinkedIn: [Vishnutharan Bavachelvan](https://www.linkedin.com/in/vishnutharan)
-
-## Contact form
-
-`dist/recruiter.css` contains the responsive layout refinements. `dist/social-preview.html` is the source for the 1200 × 630 social sharing image.
-
-The contact form submits through FormSubmit with its default spam verification and a hidden honeypot. FormSubmit accepted a test submission to the configured address and returned its success page. Receipt in the Gmail inbox still needs owner confirmation. Direct email and phone links remain available. The form discloses the third-party processor and redirects to `contact-sent.html` after submission. Update the form's `_next` URL if the hosting address changes.
-
-## CV
-
-The portfolio has one [common CV](dist/cv.html) and [downloadable PDF](dist/assets/Vishnutharan-Bavachelvan-CV.pdf). The one-page PDF includes a professional profile, education, technical skills, projects, coursework, competitions, leadership, certificates and two academic references. Previous role-specific page URLs redirect to the common page, and their historical PDF URLs serve the same common document.
-
-Edit `tools/cv-data.json` for web CV content and update `tools/cv-source.pdf` to match. Run `python tools/build_cv.py` with pypdf installed to rebuild the web CV and copy the master PDF to the current and historical download URLs. The main PDF is also saved to `output/pdf/`. Run `python tools/check_cv.py` with pdfplumber to check the CV, inspect the web and PDF versions, then run `python tools/version_assets.py <new-release-name>`.
-
-The CV uses a centered academic heading, black text, thin rules below section headings and six skill groups. Testing & Tools lists Postman, Selenium Automation, IntelliJ IDEA and VS Code. Git, Docker and GitHub Actions appear under Web Development. The academic references sit side by side in the PDF and on wider screens. The web document stays white in both themes, and all legacy PDF downloads are byte-identical to the common PDF.
-
-## Certificates and recognition
-
-Seven supplied certificates have descriptive filenames in `dist/assets/certificates/`, with organized copies in `output/certificates/`. Original files are preserved. The gallery uses existing portfolio colors in both themes, responsive cards, lazy previews and direct view/download links.
-
-The signed AIESEC membership and leadership verification letter is published under `dist/assets/letters/`. The portfolio Community section and both CV formats link to it.
-
-`tools/certificate-data.json` is the shared source for the gallery and the common CV. It separates SQL course completion, Cursor AI workshop participation, Trailblazers development-event participation, the school Accounting & ICT merit award, and participation in IEEEXtreme 17.0, IEEEXtreme 18.0 and HACKFORCE '23. No competition ranking or professional certification is inferred from participation.
-
-After editing the metadata, run `python tools/build_certificates.py`, then `python tools/build_cv.py`. Run `python tools/check_certificates.py` and `python tools/check_cv.py` to check files, content and links. PDF preview images are rendered from the supplied documents using Poppler. Finish with `python tools/version_assets.py <new-release-name>` and browser checks before publishing.
-
-Author: **vishnu-tharan**.
-
-Contact and security update (18 October 2026): the portfolio and all current/legacy CV downloads use vtharan.b@gmail.com. LinkedIn is https://www.linkedin.com/in/vishnutharan. A copy-email shortcut works in both themes. See the contact form section for the latest delivery check. See SECURITY-AUDIT.md for findings, checks and hosting limitations. Run tools/version_assets.py after generating pages to apply the browser security policy.
-
-## Editing the code
-
-See [CODE-GUIDE.md](CODE-GUIDE.md) for the file map, simple coding conventions and preview/check commands. Website source files use normal indentation and separate functions for page reveals and the education timeline.
-
-## Supplied CV PDF
-
-`tools/cv-source.pdf` is the master PDF. `python tools/build_cv.py` copies it unchanged to current and legacy downloads and rebuilds the web CV from `tools/cv-data.json`. To replace it, use `python tools/build_cv.py --pdf PATH_TO_NEW_PDF`, keep the metadata consistent, then run `python tools/check_cv.py`. The reference phone field is optional. Run the asset version script after rebuilding.
+- **Portfolio:** [vishnu-tharan.github.io/PortfolioVishnu](https://vishnu-tharan.github.io/PortfolioVishnu/)
+- **Email:** [vtharan.b@gmail.com](mailto:vtharan.b@gmail.com)
+- **GitHub:** [vishnu-tharan](https://github.com/vishnu-tharan)
+- **LinkedIn:** [Vishnutharan Bavachelvan](https://www.linkedin.com/in/vishnutharan)
