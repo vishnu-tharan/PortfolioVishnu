@@ -17,7 +17,7 @@ Personal portfolio of **Vishnutharan Bavachelvan**, B.Sc. (Hons) in Information 
 | **Serviqo** | Java, Swing, SQLite, JDBC | [GitHub](https://github.com/vishnu-tharan/Serviqo) |
 
 - **Other project:** [Pinglora](https://github.com/vishnu-tharan/Pinglora) (Python, Tkinter, SQLite)
-- **Coursework:** [Adult Income and Feature Importance](https://github.com/vishnu-tharan/Data_Science_2021ICT106) (`EL4122 Data Science`, Python) · [Glioma Grade Classification](https://github.com/vishnu-tharan/2021ICT106) (`IT4133 (P) Bioinformatics`, R)
+- **Coursework:** [Adult Income and Feature Importance](https://github.com/vishnu-tharan/Data_Science_2021ICT106) (Data Science, Python) · [Glioma Grade Classification](https://github.com/vishnu-tharan/2021ICT106) (Bioinformatics, R)
 
 ## Highlights
 

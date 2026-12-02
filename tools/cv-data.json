@@ -117,7 +117,7 @@
       "url": "https://github.com/vishnu-tharan/EventSphere",
       "live_url": "https://eventsphere-ica02.onrender.com",
       "live_label": "Live demo",
-      "summary": "Individual assignment for IT4123 (P), Agent Based Computing. Built five rule-based agents for venue scheduling, ticket bookings, QR check-in, waitlists and notifications."
+      "summary": "Agent-Based Computing project. Built five rule-based agents for venue scheduling, ticket bookings, QR check-in, waitlists and notifications."
     },
     {
       "name": "Serviqo",
@@ -127,8 +127,8 @@
     }
   ],
   "coursework": [
-    "EL4122 Data Science — feature importance comparison in Python",
-    "IT4133 (P) Bioinformatics — individual glioma data analysis in R"
+    "Data Science — feature importance comparison in Python",
+    "Bioinformatics — glioma data analysis in R"
   ],
   "additional_project": "Pinglora (Python ping monitor)"
 }
