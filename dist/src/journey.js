@@ -33,7 +33,7 @@ const years = [
     label: 'YEAR 4 / IT HONOURS',
     title: 'Honours coursework and projects.',
     body: 'Selected for the IT Honours programme at the University of Vavuniya. Built EventSphere for Agent-Based Computing and compared feature importance methods in Data Science. Also developed Buyora (MERN), SecondCircuit (Spring Boot and React), and Labriqo (PHP and MySQL).',
-    skills: ['Agent-Based Computing', 'Data Science', 'Full-stack development']
+    skills: ['Agent-Based Computing', 'Data Science', 'Software projects']
   }
 ];
 

@@ -1,4 +1,4 @@
-import './journey.js?v=20261130-copy-polish';
+import './journey.js?v=20261202-general-internship';
 
 // Reveal content once when it enters the screen. Decorations stay still.
 document.documentElement.classList.add('motion-paused');

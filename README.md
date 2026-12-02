@@ -2,9 +2,9 @@
 
 **Live site:** [vishnu-tharan.github.io/PortfolioVishnu](https://vishnu-tharan.github.io/PortfolioVishnu/) · **Web CV:** [View CV](https://vishnu-tharan.github.io/PortfolioVishnu/cv.html) · **PDF CV:** [Download PDF](dist/assets/Vishnutharan-Bavachelvan-CV.pdf)
 
-![Vishnutharan Bavachelvan — Full-Stack Developer Portfolio](dist/assets/social-preview.png)
+![Vishnutharan Bavachelvan — IT Undergraduate Portfolio](dist/assets/social-preview.png)
 
-Personal portfolio of **Vishnutharan Bavachelvan**, B.Sc. (Hons) in Information Technology undergraduate at the University of Vavuniya. Open to software development internships remotely worldwide and on-site in Sri Lanka.
+Personal portfolio of **Vishnutharan Bavachelvan**, B.Sc. (Hons) in Information Technology undergraduate at the University of Vavuniya. Open to internships in the software industry remotely worldwide and on-site in Sri Lanka.
 
 ## Featured Projects
 
