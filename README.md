@@ -11,7 +11,7 @@ Personal portfolio of **Vishnutharan Bavachelvan**, B.Sc. (Hons) in Information 
 | Project | Stack | Links |
 | --- | --- | --- |
 | **Buyora** | JavaScript, React, Express, Node.js, MongoDB | [Live store](https://buyoraa.onrender.com) · [GitHub](https://github.com/vishnu-tharan/Buyoraa) |
-| **SecondCircuit** | Java, Spring Boot, Spring Security, React, MongoDB | [GitHub](https://github.com/vishnu-tharan/SecondCircuit) |
+| **SecondCircuit** | Java, Spring Boot, Spring Security, React, MongoDB | [Live demo](https://secondcircuit.onrender.com) · [GitHub](https://github.com/vishnu-tharan/SecondCircuit) |
 | **Labriqo** | PHP, MySQL / MariaDB, HTML, CSS | [Live demo](https://labriqo.freepage.cc) · [GitHub](https://github.com/vishnu-tharan/Labriqo) |
 | **EventSphere** | Python, FastAPI, SQLAlchemy, PostgreSQL | [Live demo](https://eventsphere-ica02.onrender.com) · [GitHub](https://github.com/vishnu-tharan/EventSphere) |
 | **Serviqo** | Java, Swing, SQLite, JDBC | [GitHub](https://github.com/vishnu-tharan/Serviqo) |

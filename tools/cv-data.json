@@ -99,6 +99,8 @@
       "name": "SecondCircuit",
       "stack": "Java, Spring Boot, Spring Security, React, MongoDB",
       "url": "https://github.com/vishnu-tharan/SecondCircuit",
+      "live_url": "https://secondcircuit.onrender.com",
+      "live_label": "Live demo",
       "summary": "Built an e-waste collection and recycling platform for Sri Lanka with center search, handover requests, staff weight and outcome logging, and admin approvals using session and CSRF authentication."
     },
     {
